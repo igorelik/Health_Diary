@@ -1,0 +1,5 @@
+{
+  "name": "health-diary",
+  "private": true,
+  "workspaces": ["apps/*"]
+}
