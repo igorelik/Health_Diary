@@ -11,7 +11,7 @@ Create a small npm-workspaces monorepo for the API and cross-platform app.
 5. Review `git status`, stage only the intended source/configuration files, and make a descriptive commit.
 
 ## Agent workflow practice
-Use the project task template created in Lesson 03. Ask the coding agent to inspect the relevant files and propose a small plan before editing. Limit the request to this lesson's goal and acceptance checks. Review the diff yourself, run the listed checks, and correct the project instructions if the same mistake recurs. Keep user health data and secrets out of prompts; use synthetic fixtures.
+The reusable task template is introduced in Lesson 03. Until then, use a short task brief: state the goal (create the workspace), ask the agent to inspect the repo and propose the files/scripts it plans to add, and specify that it should wait before editing. Once you approve the plan, keep implementation limited to this lesson. Review `git status` and the diff, then run the install/checks yourself.
 
 ## Checks
 Run `npm install` at the root and verify a single lockfile is created there. Confirm there are no nested lockfiles or committed `node_modules`.
