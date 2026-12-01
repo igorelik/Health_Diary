@@ -1,9 +1,30 @@
-Read the repository AGENTS.md, Lessons/ProjectPlan.md, and the guide for the selected lesson.
-First inspect the relevant files and summarize the current state, proposed file changes, and verification commands. Do not edit yet.
+## Context to read
 
-Goal: [one observable outcome]
-Scope: [allowed files or area]
-Out of scope: [nearby work to leave alone]
-Acceptance checks: [observable behavior and edge cases]
+- Repository `AGENTS.md`
+- `Lessons/ProjectPlan.md`
+- Guide for the selected lesson
+- Relevant source files and tests
 
-After I confirm the plan, implement only this task. Run the listed checks, inspect your own diff, and report changed files, test output, and unresolved issues. Do not commit, push, deploy, or use real health data or secrets.
+## Goal
+
+[One observable outcome]
+
+## Scope
+
+[Files or areas that may change]
+
+## Out of scope
+
+[Adjacent features and unrelated cleanup]
+
+## Acceptance checks
+
+[Expected behavior and edge cases]
+
+## Verification
+
+[Exact commands to run, once known]
+
+## Workflow
+
+Inspect the relevant files and tests; summarize the current state, proposed changes, and verification commands before editing. Wait for agreement on the plan. Implement only the agreed scope, run the listed checks, inspect the diff, and report changed files, results, and remaining issues. Do not commit, push, deploy, or access external systems unless explicitly requested. Do not use real health data or secrets.

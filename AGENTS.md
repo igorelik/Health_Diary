@@ -10,7 +10,8 @@ Build a personal health diary with manual sleep and exercise entry, trend report
 - **Data access:** Prisma migrations and routine queries. Keep date rules and business logic in tested service functions.
 - **Tests:** Vitest for API and unit logic; React Native Testing Library for UI; PostgreSQL integration tests against a dedicated test database.
 - **AI:** hosted LLM called from the backend only. SQL handles numeric metrics; RAG retrieves text notes. Start with synthetic data.
-- **Coding agents:** repository-level `AGENTS.md`, focused task prompts, small reviewable changes, and human-run verification. Add skills, MCP, or subagents only when a repeated workflow or external integration needs them.
+- **Privacy:** use synthetic data for development; do not include real health data or secrets in prompts, fixtures, logs, or commits. Keep credentials out of source control.
+- **Coding agents:** inspect relevant files and tests before editing. For code changes, write or update tests before implementation, then run the relevant checks. Keep changes focused and reviewable. Report changed files, verification performed and results, and any remaining issues. Do not commit, push, deploy, or access external systems unless explicitly requested.
 
 ## Project roadmap
-Roadmap can be found in the Lessons/ProjectPlan.md file
+See [Lessons/ProjectPlan.md](Lessons/ProjectPlan.md) for the roadmap and the relevant lesson guide for task-specific requirements.
