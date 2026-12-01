@@ -51,8 +51,21 @@ Start with [`Lessons/ProjectPlan.md`](Lessons/ProjectPlan.md). The lesson titles
 
 ## Project structure
 
+- `apps/api/` — Node.js API workspace.
+- `apps/mobile/` — React Native mobile app workspace.
 - `Lessons/ProjectPlan.md` — progress checklist and roadmap.
 - `Lessons/LessonNN-Name/lesson.md` — detailed guide for each lesson.
+
+The root `package.json` defines both apps as npm workspaces. Run `npm install` once
+from the repository root to install dependencies and create the root lockfile.
+Run app scripts from the root with the workspace name, for example:
+
+```sh
+npm run <script> --workspace=@health-diary/api
+npm run <script> --workspace=@health-diary/mobile
+```
+
+Each app's `package.json` will define its own scripts as those features are added.
 
 ## Local prerequisites
 
