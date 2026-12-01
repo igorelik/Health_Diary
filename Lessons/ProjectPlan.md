@@ -27,8 +27,8 @@ Build a personal health diary with manual sleep and exercise entry, trend report
 
 ## Phase 1 — Environment and agent setup
 
-- [ ] **Lesson 01 — Set up the development environment** ([guide](Lesson01-Setup-Development-Environment/lesson.md))
-- [ ] **Lesson 02 — Create the app workspace** ([guide](Lesson02-Scaffold-Monorepo/lesson.md))
+- [x] **Lesson 01 — Set up the development environment** ([guide](Lesson01-Setup-Development-Environment/lesson.md))
+- [x] **Lesson 02 — Create the app workspace** ([guide](Lesson02-Scaffold-Monorepo/lesson.md))
 - [ ] **Lesson 03 — Configure the project for coding agents** ([guide](Lesson03-Configure-Coding-Agents/lesson.md))
 - [ ] **Lesson 04 — Work effectively with coding agents** ([guide](Lesson04-Work-With-Coding-Agents/lesson.md))
 - [ ] **Lesson 05 — Add TypeScript and quality checks** ([guide](Lesson05-TypeScript-Quality-CI/lesson.md))
