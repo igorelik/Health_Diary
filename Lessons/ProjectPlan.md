@@ -36,7 +36,7 @@ Build a personal health diary with manual sleep and exercise entry, trend report
 
 ## Phase 2 — API and data
 
-- [ ] **Lesson 07 — Build the first API endpoint** ([guide](Lesson07-API-Health-Endpoint/lesson.md))
+- [x] **Lesson 07 — Build the first API endpoint** ([guide](Lesson07-API-Health-Endpoint/lesson.md))
 - [ ] **Lesson 08 — Connect Prisma and create the data model** ([guide](Lesson08-Prisma-Schema-Migrations/lesson.md))
 - [ ] **Lesson 09 — Validate requests and standardize errors** ([guide](Lesson09-Validation-Error-Handling/lesson.md))
 - [ ] **Lesson 10 — Implement sleep-entry API operations** ([guide](Lesson10-Sleep-Entry-API/lesson.md))
