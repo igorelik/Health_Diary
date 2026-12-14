@@ -1,0 +1,59 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model UserEntry {
+  id              String          @id @default(uuid()) @db.Uuid
+  name            String          @db.VarChar(100)
+  createdAt       DateTime        @default(now()) @db.Timestamptz(3)
+  updatedAt       DateTime        @updatedAt @db.Timestamptz(3)
+  sleepEntries    SleepEntry[]
+  exerciseEntries ExerciseEntry[]
+
+  @@map("Users")
+}
+
+model SleepEntry {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @db.Uuid
+  duration  Int
+  date      DateTime  @db.Timestamptz(3)
+  createdAt DateTime  @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime  @updatedAt @db.Timestamptz(3)
+  user      UserEntry @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, date])
+  @@map("Sleeps")
+}
+
+model ActivityTypeEntry {
+  id              Int             @id
+  label           String
+  exerciseEntries ExerciseEntry[]
+
+  @@map("ActivityTypes")
+}
+
+model ExerciseEntry {
+  id                  String            @id @default(uuid()) @db.Uuid
+  userId              String            @db.Uuid
+  activityTypeId      Int
+  duration            Int
+  /// Energy burned, in kilocalories (kcal).
+  energyBurntCalories Int
+  intensity           Int
+  startDateTime       DateTime          @db.Timestamptz(3)
+  createdAt           DateTime          @default(now()) @db.Timestamptz(3)
+  updatedAt           DateTime          @updatedAt @db.Timestamptz(3)
+  user                UserEntry         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  activityType        ActivityTypeEntry @relation(fields: [activityTypeId], references: [id], onDelete: Restrict)
+
+  @@index([userId, startDateTime])
+  @@index([activityTypeId])
+  @@map("Exercises")
+}
