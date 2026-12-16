@@ -48,6 +48,8 @@ describe("API routes", () => {
     );
 
     expect(response.status).toBe(404);
-    expect(await response.json()).toEqual({ error: "Not Found" });
+    expect(await response.json()).toEqual({
+      error: { code: "NOT_FOUND", message: "Route not found" },
+    });
   });
 });
